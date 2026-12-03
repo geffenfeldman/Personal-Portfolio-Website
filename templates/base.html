@@ -8,10 +8,10 @@
   <link href="{{ url_for('static', filename='css/style.css') }}" rel="stylesheet">
 </head>
 <body>
-  <nav class="navbar navbar-expand-sm border-bottom">
-    <div class="container">
-      <a class="navbar-brand fw-bold" href="{{ url_for('about') }}">Your Name</a>
-      <ul class="navbar-nav flex-row gap-3">
+  <nav class="site-nav">
+    <div class="container d-flex flex-column align items-center py-3">
+      <a class="site-name" href="{{url_for('about') }}">Geffen Feldman</a>
+      <ul class="nav justify-content-center gap-4">
         <li class="nav-item"><a class="nav-link" href="{{ url_for('about') }}">About</a></li>
         <li class="nav-item"><a class="nav-link" href="{{ url_for('resume') }}">Resume</a></li>
         <li class="nav-item"><a class="nav-link" href="{{ url_for('portfolio') }}">Portfolio</a></li>

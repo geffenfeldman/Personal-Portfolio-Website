@@ -1,4 +1,28 @@
 body {
-	background-color: #f3f1ec;
+	background-color: #eaf1fb;
 	color: #14213d;
+}
+
+.site-nav{
+	background-color: #0a3d91;
+}
+
+.site-name{
+	color: #ffffff;
+	font-size: 1.75rem;
+	font-weight: 700;
+	text-decoration: none;
+	margin-bottom: 0.5rem;
+}
+
+.site-nav .nav-link{
+	color: #cfe0ff;
+}
+
+.site-nav .nav-link: hover{
+	color: #ffffff;
+}
+
+h1{
+	color: #0a3d91;
 }
