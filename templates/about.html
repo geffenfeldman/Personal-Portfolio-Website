@@ -2,51 +2,53 @@
 {% block title %}About{% endblock %}
 
 {% block content %}
-<section class="hero">
-  <div>
-    <h1>Geffen Feldman</h1>
-    <p class="lede">I'm a Computer Science student at the University of Pittsburgh interested in exploring how technology can solve everyday problems. I enjoy the process of building things, experimenting with new ideas, and finding ways to make technology more useful and accessible.</p>
-    <p class="actions">
-      <a class="button" href="{{ url_for('portfolio') }}">View projects</a>
-      <a class="button button--quiet" href="{{ url_for('resume') }}">Read my resume</a>
-    </p>
+<section class="row align-items-center g-5 py-5">
+  <div class="col-md-7">
+    <h1 class="display-3 fw-bold">Geffen Feldman</h1>
+    <p class="lede mt-3">I'm a computer science student at the University of Pittsburgh. I'm most interested in creating user-facing technology that people interact with every day.</p>
+    <div class="d-flex flex-wrap gap-3 mt-4">
+      <a class="btn btn-site" href="{{ url_for('portfolio') }}">View projects</a>
+      <a class="btn btn-site-outline" href="{{ url_for('resume') }}">Read my resume</a>
+    </div>
   </div>
-
-  <img class="portrait" src="{{ url_for('static', filename='images/profile.jpg') }}" alt="Portrait of Geffen Feldman">
+  <div class="col-md-5">
+    <img class="img-fluid rounded portrait d-block ms-md-auto" src="{{ url_for('static', filename='images/profile.jpg') }}" alt="Portrait of Geffen Feldman">
+  </div>
 </section>
 
-<aside class="glance" aria-label="Education at a glance">
-  <dl>
-    <div>
+<aside class="glance rounded p-4 mb-5" aria-label="Education at a glance">
+  <dl class="row g-4 mb-0">
+    <div class="col-md-5">
       <dt>School</dt>
-      <dd>University of Pittsburgh<br>School of Computing and Information</dd>
+      <dd class="mb-0">University of Pittsburgh<br>School of Computing and Information</dd>
     </div>
-    <div>
+    <div class="col-md-4">
       <dt>Studying</dt>
-      <dd>Computer Science, with a minor in Economics</dd>
+      <dd class="mb-0">Computer Science, with a minor in Economics</dd>
     </div>
-    <div>
+    <div class="col-md-3">
       <dt>Graduating</dt>
-      <dd>May 2028</dd>
+      <dd class="mb-0">May 2028</dd>
     </div>
   </dl>
 </aside>
 
-
-<section class="split">
-  <h2>Recent work</h2>
-  <div>
-    <div class="entry">
-      <h3>Tikkun Olam Makers</h3>
-      <p class="entry__org">Executive board member, University of Pittsburgh</p>
-      <p>We build affordable assistive technology, like a sensory board and a cutting board for a program that serves children with disabilities.</p>
+<section class="section-row py-4">
+  <div class="row g-4">
+    <div class="col-md-3"><h2 class="h5">Recent work</h2></div>
+    <div class="col-md-9">
+      <div class="entry">
+        <h3 class="h5 mb-0">Tikkun Olam Makers</h3>
+        <p class="mb-1">Executive board member, University of Pittsburgh</p>
+        <p>We build affordable assistive technology, like a sensory board and a cutting board for a program that serves children with disabilities.</p>
+      </div>
+      <div class="entry">
+        <h3 class="h5 mb-0">JOFA journal archive</h3>
+        <p class="mb-1">Intern, summer 2026</p>
+        <p>I digitized and organized 30 years of journals, turning PDF publications into an online resource anyone can use.</p>
+      </div>
+      <p class="fw-semibold mb-0"><a href="{{ url_for('portfolio') }}">See all projects</a></p>
     </div>
-    <div class="entry">
-      <h3>JOFA journal archive</h3>
-      <p class="entry__org">Intern, summer 2026</p>
-      <p>I digitized and organized 30 years of journals, turning PDF publications into an online resource anyone can use.</p>
-    </div>
-    <p class="more"><a href="{{ url_for('portfolio') }}">See all projects</a></p>
   </div>
 </section>
 {% endblock %}

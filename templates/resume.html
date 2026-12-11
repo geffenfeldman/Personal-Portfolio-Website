@@ -2,138 +2,180 @@
 {% block title %}Resume{% endblock %}
 
 {% block content %}
-<div class="page-head">
+<div class="page-head d-flex flex-wrap justify-content-between align-items-end gap-3">
   <h1>Resume</h1>
-  <a class="button" href="{{ url_for('static', filename='resume.pdf') }}" download>Download PDF</a>
+  <a class="btn btn-site" href="{{ url_for('static', filename='resume.pdf') }}" download>Download PDF</a>
 </div>
 
-<section class="split">
-  <h2>Education</h2>
-  <div>
-    <div class="entry">
-      <div class="entry__head">
-        <h3>University of Pittsburgh</h3>
-        <span class="entry__date">Expected May 2028</span>
-      </div>
-      <p class="entry__org">B.S. in Computer Science, School of Computing and Information</p>
-    </div>
-    <div class="entry">
-      <div class="entry__head">
-        <h3>Bar Ilan XP</h3>
-        <span class="entry__date">October 2023 to June 2024</span>
-      </div>
-      <p class="entry__org">Gap year program, Ramat Gan, Israel</p>
-    </div>
-  </div>
-</section>
+<!-- BOOTSTRAP COMPONENT: Accordion (click a section title to collapse or open it) -->
+<div class="accordion mb-4" id="resumeAccordion">
 
-<section class="split">
-  <h2>Experience</h2>
-  <div>
-    <div class="entry">
-      <div class="entry__head">
-        <h3>Intern</h3>
-        <span class="entry__date">June to August 2026</span>
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                data-bs-target="#sec-education" aria-expanded="true" aria-controls="sec-education">Education</button>
+      </h2>
+      <div id="sec-education" class="accordion-collapse collapse show">
+        <div class="accordion-body">
+        <div class="entry">
+          <div class="d-flex flex-wrap justify-content-between align-items-baseline gap-1">
+            <h3 class="h5 mb-0">University of Pittsburgh</h3>
+            <span class="entry-date">Expected May 2028</span>
+          </div>
+          <p class="mb-0">B.S. in Computer Science, School of Computing and Information</p>
+        </div>
+        <div class="entry">
+          <div class="d-flex flex-wrap justify-content-between align-items-baseline gap-1">
+            <h3 class="h5 mb-0">Bar Ilan XP</h3>
+            <span class="entry-date">October 2023 to June 2024</span>
+          </div>
+          <p class="mb-0">Gap year program, Ramat Gan, Israel</p>
+        </div>
+        </div>
       </div>
-      <p class="entry__org">Jewish Orthodox Feminist Alliance (JOFA), Remote</p>
-      <ul>
-        <li>Digitized and organized 30 years of JOFA journal archives, transforming PDF publications into an accessible online resource.</li>
-      </ul>
     </div>
-    <div class="entry">
-      <div class="entry__head">
-        <h3>Counselor/Shadow</h3>
-        <span class="entry__date">June to August 2024</span>
-      </div>
-      <p class="entry__org">Jewish Community Center, Tenafly, NJ</p>
-      <ul>
-        <li>Provided individualized support to campers with diverse needs, helping facilitate participation in daily activities.</li>
-      </ul>
-    </div>
-  </div>
-</section>
 
-<section class="split">
-  <h2>Academic projects</h2>
-  <div>
-    <div class="entry">
-      <div class="entry__head">
-        <h3>Unsigned Binary Arithmetic Library (Java)</h3>
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                data-bs-target="#sec-experience" aria-expanded="true" aria-controls="sec-experience">Experience</button>
+      </h2>
+      <div id="sec-experience" class="accordion-collapse collapse show">
+        <div class="accordion-body">
+        <div class="entry">
+          <div class="d-flex flex-wrap justify-content-between align-items-baseline gap-1">
+            <h3 class="h5 mb-0">Intern</h3>
+            <span class="entry-date">June to August 2026</span>
+          </div>
+          <p class="mb-0">Jewish Orthodox Feminist Alliance (JOFA), Remote</p>
+          <ul class="mt-2 mb-0">
+            <li>Digitized and organized 30 years of JOFA journal archives, transforming PDF publications into an accessible online resource.</li>
+          </ul>
+        </div>
+        <div class="entry">
+          <div class="d-flex flex-wrap justify-content-between align-items-baseline gap-1">
+            <h3 class="h5 mb-0">Counselor/Shadow</h3>
+            <span class="entry-date">June to August 2024</span>
+          </div>
+          <p class="mb-0">Jewish Community Center, Tenafly, NJ</p>
+          <ul class="mt-2 mb-0">
+            <li>Provided individualized support to campers with diverse needs, helping facilitate participation in daily activities.</li>
+          </ul>
+        </div>
+        </div>
       </div>
-      <p class="entry__org">Intermediate Programming course project</p>
     </div>
-  </div>
-</section>
 
-<section class="split">
-  <h2>Campus involvement</h2>
-  <div>
-    <div class="entry">
-      <div class="entry__head">
-        <h3>Participant and Executive Board Member</h3>
-        <span class="entry__date">January 2025 to present</span>
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                data-bs-target="#sec-projects" aria-expanded="true" aria-controls="sec-projects">Academic projects</button>
+      </h2>
+      <div id="sec-projects" class="accordion-collapse collapse show">
+        <div class="accordion-body">
+        <div class="entry">
+          <div class="d-flex flex-wrap justify-content-between align-items-baseline gap-1">
+            <h3 class="h5 mb-0">Unsigned Binary Arithmetic Library (Java)</h3>
+            
+          </div>
+          <p class="mb-0">Intermediate Programming course project</p>
+        </div>
+        </div>
       </div>
-      <p class="entry__org">Tikkun Olam Makers, Pittsburgh, PA</p>
-      <ul>
-        <li>Collaborate on affordable assistive technology projects, such as a sensory board and a cutting board, both for a program for disabled children.</li>
-      </ul>
     </div>
-  </div>
-</section>
 
-<section class="split">
-  <h2>Volunteer experience</h2>
-  <div>
-    <div class="entry">
-      <div class="entry__head">
-        <h3>Intern</h3>
-        <span class="entry__date">June to October 2025</span>
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                data-bs-target="#sec-campus" aria-expanded="true" aria-controls="sec-campus">Campus involvement</button>
+      </h2>
+      <div id="sec-campus" class="accordion-collapse collapse show">
+        <div class="accordion-body">
+        <div class="entry">
+          <div class="d-flex flex-wrap justify-content-between align-items-baseline gap-1">
+            <h3 class="h5 mb-0">Participant and Executive Board Member</h3>
+            <span class="entry-date">January 2025 to present</span>
+          </div>
+          <p class="mb-0">Tikkun Olam Makers, Pittsburgh, PA</p>
+          <ul class="mt-2 mb-0">
+            <li>Collaborate on affordable assistive technology projects, such as a sensory board and a cutting board, both for a program for disabled children.</li>
+          </ul>
+        </div>
+        </div>
       </div>
-      <p class="entry__org">Connyct, Remote</p>
-      <ul>
-        <li>Contributed to the launch of a college-focused social media platform by researching student engagement and potential platform features.</li>
-      </ul>
     </div>
-    <div class="entry">
-      <div class="entry__head">
-        <h3>Volunteer</h3>
-        <span class="entry__date">September 2021 to May 2023</span>
-      </div>
-      <p class="entry__org">Jump Therapy, Englewood, NJ</p>
-      <ul>
-        <li>Worked one-on-one with a participant with special needs to support engagement in therapeutic activities.</li>
-      </ul>
-    </div>
-  </div>
-</section>
 
-<section class="split">
-  <h2>Honors and awards</h2>
-  <div>
-    <div class="entry">
-      <div class="entry__head">
-        <h3>Finalist, CIJE tank</h3>
-        <span class="entry__date">September 2020 to November 2021</span>
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                data-bs-target="#sec-volunteer" aria-expanded="true" aria-controls="sec-volunteer">Volunteer experience</button>
+      </h2>
+      <div id="sec-volunteer" class="accordion-collapse collapse show">
+        <div class="accordion-body">
+        <div class="entry">
+          <div class="d-flex flex-wrap justify-content-between align-items-baseline gap-1">
+            <h3 class="h5 mb-0">Intern</h3>
+            <span class="entry-date">June to October 2025</span>
+          </div>
+          <p class="mb-0">Connyct, Remote</p>
+          <ul class="mt-2 mb-0">
+            <li>Contributed to the launch of a college-focused social media platform by researching student engagement and potential platform features.</li>
+          </ul>
+        </div>
+        <div class="entry">
+          <div class="d-flex flex-wrap justify-content-between align-items-baseline gap-1">
+            <h3 class="h5 mb-0">Volunteer</h3>
+            <span class="entry-date">September 2021 to May 2023</span>
+          </div>
+          <p class="mb-0">Jump Therapy, Englewood, NJ</p>
+          <ul class="mt-2 mb-0">
+            <li>Worked one-on-one with a participant with special needs to support engagement in therapeutic activities.</li>
+          </ul>
+        </div>
+        </div>
       </div>
-      <p class="entry__org">Center for Initiatives in Jewish Education, Paramus, NJ</p>
-      <ul>
-        <li>Co-designed a wearable safety vest for urban cyclists featuring an integrated signaling system.</li>
-      </ul>
     </div>
-  </div>
-</section>
 
-<section class="split">
-  <h2>Skills</h2>
-  <dl class="skills">
-    <dt>Programming languages</dt>
-    <dd>Python, Java, C, MIPS Assembly, x86 Assembly</dd>
-    <dt>Concepts</dt>
-    <dd>Object-Oriented Programming, Data Structures, Algorithmic Problem Solving</dd>
-    <dt>Tools</dt>
-    <dd>Git/GitHub, Logisim, DaVinci Resolve, Audacity</dd>
-    <dt>Spoken languages</dt>
-    <dd>Hebrew</dd>
-  </dl>
-</section>
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                data-bs-target="#sec-honors" aria-expanded="true" aria-controls="sec-honors">Honors and awards</button>
+      </h2>
+      <div id="sec-honors" class="accordion-collapse collapse show">
+        <div class="accordion-body">
+        <div class="entry">
+          <div class="d-flex flex-wrap justify-content-between align-items-baseline gap-1">
+            <h3 class="h5 mb-0">Finalist, CIJE tank</h3>
+            <span class="entry-date">September 2020 to November 2021</span>
+          </div>
+          <p class="mb-0">Center for Initiatives in Jewish Education, Paramus, NJ</p>
+          <ul class="mt-2 mb-0">
+            <li>Co-designed a wearable safety vest for urban cyclists featuring an integrated signaling system.</li>
+          </ul>
+        </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                data-bs-target="#sec-skills" aria-expanded="true" aria-controls="sec-skills">Skills</button>
+      </h2>
+      <div id="sec-skills" class="accordion-collapse collapse show">
+        <div class="accordion-body">
+        <dl class="row mb-0">
+          <dt class="col-sm-4">Programming languages</dt>
+          <dd class="col-sm-8">Python, Java, C, MIPS Assembly, x86 Assembly</dd>
+          <dt class="col-sm-4">Concepts</dt>
+          <dd class="col-sm-8">Object-Oriented Programming, Data Structures, Algorithmic Problem Solving</dd>
+          <dt class="col-sm-4">Tools</dt>
+          <dd class="col-sm-8">Git/GitHub, Logisim, DaVinci Resolve, Audacity</dd>
+          <dt class="col-sm-4">Spoken languages</dt>
+          <dd class="col-sm-8">Hebrew</dd>
+        </dl>
+        </div>
+      </div>
+    </div>
+</div>
 {% endblock %}
