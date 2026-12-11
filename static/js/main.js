@@ -1,6 +1,5 @@
-
 document.addEventListener("DOMContentLoaded", function () {
-  var button = document.getElementById("geffen.feldman@gmail.com");
+  var button = document.getElementById("copy-email");
   if (!button) return;
 
   var email = "geffen.feldman@gmail.com";
