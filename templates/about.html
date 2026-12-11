@@ -2,6 +2,51 @@
 {% block title %}About{% endblock %}
 
 {% block content %}
-<h1>About me</h1>
-<p>I am a junior at The University of Pittsburgh. I am currently planning to major in Computer Science with a minor in Economics.</p>
+<section class="hero">
+  <div>
+    <h1>Geffen Feldman</h1>
+    <p class="lede">I'm a Computer Science student at the University of Pittsburgh interested in exploring how technology can solve everyday problems. I enjoy the process of building things, experimenting with new ideas, and finding ways to make technology more useful and accessible.</p>
+    <p class="actions">
+      <a class="button" href="{{ url_for('portfolio') }}">View projects</a>
+      <a class="button button--quiet" href="{{ url_for('resume') }}">Read my resume</a>
+    </p>
+  </div>
+
+  <img class="portrait" src="{{ url_for('static', filename='images/profile.jpg') }}" alt="Portrait of Geffen Feldman">
+</section>
+
+<aside class="glance" aria-label="Education at a glance">
+  <dl>
+    <div>
+      <dt>School</dt>
+      <dd>University of Pittsburgh<br>School of Computing and Information</dd>
+    </div>
+    <div>
+      <dt>Studying</dt>
+      <dd>Computer Science, with a minor in Economics</dd>
+    </div>
+    <div>
+      <dt>Graduating</dt>
+      <dd>May 2028</dd>
+    </div>
+  </dl>
+</aside>
+
+
+<section class="split">
+  <h2>Recent work</h2>
+  <div>
+    <div class="entry">
+      <h3>Tikkun Olam Makers</h3>
+      <p class="entry__org">Executive board member, University of Pittsburgh</p>
+      <p>We build affordable assistive technology, like a sensory board and a cutting board for a program that serves children with disabilities.</p>
+    </div>
+    <div class="entry">
+      <h3>JOFA journal archive</h3>
+      <p class="entry__org">Intern, summer 2026</p>
+      <p>I digitized and organized 30 years of journals, turning PDF publications into an online resource anyone can use.</p>
+    </div>
+    <p class="more"><a href="{{ url_for('portfolio') }}">See all projects</a></p>
+  </div>
+</section>
 {% endblock %}

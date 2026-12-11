@@ -2,41 +2,138 @@
 {% block title %}Resume{% endblock %}
 
 {% block content %}
-<div class="d-flex justify-content-between align-items-center mb-4">
-  <h1 class="mb-0">Resume</h1>
-  <a class="btn btn-primary" href="{{ url_for('static', filename='resume.pdf') }}" download>Download PDF</a>
+<div class="page-head">
+  <h1>Resume</h1>
+  <a class="button" href="{{ url_for('static', filename='resume.pdf') }}" download>Download PDF</a>
 </div>
 
-<section class="mb-5">
+<section class="split">
   <h2>Education</h2>
-  <h3 class="h5 mb-0">B.S. in Computer Science</h3>
-  <p class="text-muted mb-1">University of Pittsburgh · 2023 – Present</p>
-  <ul>
-    <li>Relevant coursework: ...</li>
-  </ul>
+  <div>
+    <div class="entry">
+      <div class="entry__head">
+        <h3>University of Pittsburgh</h3>
+        <span class="entry__date">Expected May 2028</span>
+      </div>
+      <p class="entry__org">B.S. in Computer Science, School of Computing and Information</p>
+    </div>
+    <div class="entry">
+      <div class="entry__head">
+        <h3>Bar Ilan XP</h3>
+        <span class="entry__date">October 2023 to June 2024</span>
+      </div>
+      <p class="entry__org">Gap year program, Ramat Gan, Israel</p>
+    </div>
+  </div>
 </section>
 
-<section class="mb-5">
+<section class="split">
   <h2>Experience</h2>
-  <h3 class="h5 mb-0">Job title</h3>
-  <p class="text-muted mb-1">Organization · Dates</p>
-  <ul>
-    <li>What you did and what came of it.</li>
-  </ul>
+  <div>
+    <div class="entry">
+      <div class="entry__head">
+        <h3>Intern</h3>
+        <span class="entry__date">June to August 2026</span>
+      </div>
+      <p class="entry__org">Jewish Orthodox Feminist Alliance (JOFA), Remote</p>
+      <ul>
+        <li>Digitized and organized 30 years of JOFA journal archives, transforming PDF publications into an accessible online resource.</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="entry__head">
+        <h3>Counselor/Shadow</h3>
+        <span class="entry__date">June to August 2024</span>
+      </div>
+      <p class="entry__org">Jewish Community Center, Tenafly, NJ</p>
+      <ul>
+        <li>Provided individualized support to campers with diverse needs, helping facilitate participation in daily activities.</li>
+      </ul>
+    </div>
+  </div>
 </section>
 
-<section class="mb-5">
-  <h2>Volunteering and activities</h2>
-  <h3 class="h5 mb-0">Role</h3>
-  <p class="text-muted mb-1">Organization · Dates</p>
-  <ul>
-    <li>What you did.</li>
-  </ul>
+<section class="split">
+  <h2>Academic projects</h2>
+  <div>
+    <div class="entry">
+      <div class="entry__head">
+        <h3>Unsigned Binary Arithmetic Library (Java)</h3>
+      </div>
+      <p class="entry__org">Intermediate Programming course project</p>
+    </div>
+  </div>
 </section>
 
-<section class="mb-5">
+<section class="split">
+  <h2>Campus involvement</h2>
+  <div>
+    <div class="entry">
+      <div class="entry__head">
+        <h3>Participant and Executive Board Member</h3>
+        <span class="entry__date">January 2025 to present</span>
+      </div>
+      <p class="entry__org">Tikkun Olam Makers, Pittsburgh, PA</p>
+      <ul>
+        <li>Collaborate on affordable assistive technology projects, such as a sensory board and a cutting board, both for a program for disabled children.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="split">
+  <h2>Volunteer experience</h2>
+  <div>
+    <div class="entry">
+      <div class="entry__head">
+        <h3>Intern</h3>
+        <span class="entry__date">June to October 2025</span>
+      </div>
+      <p class="entry__org">Connyct, Remote</p>
+      <ul>
+        <li>Contributed to the launch of a college-focused social media platform by researching student engagement and potential platform features.</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="entry__head">
+        <h3>Volunteer</h3>
+        <span class="entry__date">September 2021 to May 2023</span>
+      </div>
+      <p class="entry__org">Jump Therapy, Englewood, NJ</p>
+      <ul>
+        <li>Worked one-on-one with a participant with special needs to support engagement in therapeutic activities.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="split">
+  <h2>Honors and awards</h2>
+  <div>
+    <div class="entry">
+      <div class="entry__head">
+        <h3>Finalist, CIJE tank</h3>
+        <span class="entry__date">September 2020 to November 2021</span>
+      </div>
+      <p class="entry__org">Center for Initiatives in Jewish Education, Paramus, NJ</p>
+      <ul>
+        <li>Co-designed a wearable safety vest for urban cyclists featuring an integrated signaling system.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="split">
   <h2>Skills</h2>
-  <p>Python, C, HTML/CSS, Git, ...</p>
+  <dl class="skills">
+    <dt>Programming languages</dt>
+    <dd>Python, Java, C, MIPS Assembly, x86 Assembly</dd>
+    <dt>Concepts</dt>
+    <dd>Object-Oriented Programming, Data Structures, Algorithmic Problem Solving</dd>
+    <dt>Tools</dt>
+    <dd>Git/GitHub, Logisim, DaVinci Resolve, Audacity</dd>
+    <dt>Spoken languages</dt>
+    <dd>Hebrew</dd>
+  </dl>
 </section>
-<iframe src="{{ url_for('static', filename='resume.pdf') }}" width="100%" height="800" title="Resume PDF"></iframe>
 {% endblock %}
